@@ -151,12 +151,6 @@ def main():
     
     print(f"\nDisplaying data for {len(processed_data)} products, sorted by '{SORT_BY_SPEC}' (descending).")
     display_table(processed_data)
-    
-    for product in processed_data:
-        if product["product_code"] == "SID4 UHR":
-            print(product)
-            break
-    
 
 
 def load_data(file_path: Path) -> dict:
