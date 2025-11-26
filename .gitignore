@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+env/
+
+# Data files
+# Generated data should not be committed to version control.
+data/
+
+# IDE
+.vscode/
+.idea/

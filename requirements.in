@@ -1,0 +1,7 @@
+# Direct dependencies for the project.
+# Use 'pip-compile' to generate the requirements.txt file.
+
+requests
+beautifulsoup4
+rich # For printing beautiful, formatted tables in the terminal
+lxml # A faster parser for BeautifulSoup
