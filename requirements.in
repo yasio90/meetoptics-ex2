@@ -3,5 +3,5 @@
 
 requests
 beautifulsoup4
-rich # For printing beautiful, formatted tables in the terminal
+rich # For printing formatted tables in the terminal
 lxml # A faster parser for BeautifulSoup

@@ -6,9 +6,9 @@ __pycache__/
 venv/
 env/
 
-# Data files
-# Generated data should not be committed to version control.
-data/
+# Generated data should not be committed to version control, but the folder should be kept.
+data/*
+!data/.gitkeep
 
 # IDE
 .vscode/
